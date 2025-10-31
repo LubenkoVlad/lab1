@@ -1,5 +1,6 @@
 {
   "library_name": "Центральная городская библиотека",
+  "library_address": "ул. Ленина, 1",
   "books": [
     {
       "title": "Война и мир",
@@ -7,50 +8,48 @@
       "author": {
         "name": "Лев Толстой",
         "author_id": 1,
-        "country": "Россия"
+        "country": "Россия",
+        "biography": "Великий русский писатель"
       },
       "year": 1869,
       "genre": "Роман",
-      "is_available": false,
+      "isbn": "978-5-17-112948-3",
+      "publisher": {
+        "name": "Эксмо",
+        "publisher_id": 1,
+        "address": "Москва"
+      },
+      "category": {
+        "name": "Русская классика",
+        "category_id": 1,
+        "description": "Классическая русская литература"
+      },
+      "status": "выдана",
       "current_reader_id": 1
     },
     {
-      "title": "Анна Каренина",
-      "book_id": 2,
-      "author": {
-        "name": "Лев Толстой",
-        "author_id": 1,
-        "country": "Россия"
-      },
-      "year": 1877,
-      "genre": "Роман",
-      "is_available": true,
-      "current_reader_id": null
-    },
-    {
       "title": "Преступление и наказание",
-      "book_id": 3,
+      "book_id": 2,
       "author": {
         "name": "Фёдор Достоевский",
         "author_id": 2,
-        "country": "Россия"
+        "country": "Россия",
+        "biography": "Классик русской литературы"
       },
       "year": 1866,
       "genre": "Роман",
-      "is_available": false,
-      "current_reader_id": 2
-    },
-    {
-      "title": "Евгений Онегин",
-      "book_id": 4,
-      "author": {
-        "name": "Александр Пушкин",
-        "author_id": 3,
-        "country": "Россия"
+      "isbn": "978-5-04-106256-7",
+      "publisher": {
+        "name": "АСТ",
+        "publisher_id": 2,
+        "address": "Москва"
       },
-      "year": 1833,
-      "genre": "Поэма",
-      "is_available": true,
+      "category": {
+        "name": "Русская классика",
+        "category_id": 1,
+        "description": "Классическая русская литература"
+      },
+      "status": "зарезервирована",
       "current_reader_id": null
     }
   ],
@@ -59,34 +58,76 @@
       "name": "Иван Иванов",
       "reader_id": 1,
       "phone": "+7-926-456-78-90",
+      "address": "ул. Пушкина, 10",
+      "status": "активен",
       "borrowed_books_ids": [
         1
-      ]
+      ],
+      "fine_amount": 0.0
     },
     {
       "name": "Мария Петрова",
       "reader_id": 2,
       "phone": "+7-918-654-32-10",
-      "borrowed_books_ids": [
-        3
-      ]
+      "address": "ул. Гоголя, 20",
+      "status": "активен",
+      "borrowed_books_ids": [],
+      "fine_amount": 0.0
     }
   ],
   "authors": [
     {
       "name": "Лев Толстой",
       "author_id": 1,
-      "country": "Россия"
+      "country": "Россия",
+      "biography": "Великий русский писатель"
     },
     {
       "name": "Фёдор Достоевский",
       "author_id": 2,
-      "country": "Россия"
+      "country": "Россия",
+      "biography": "Классик русской литературы"
+    }
+  ],
+  "publishers": [
+    {
+      "name": "Эксмо",
+      "publisher_id": 1,
+      "address": "Москва"
     },
     {
-      "name": "Александр Пушкин",
-      "author_id": 3,
-      "country": "Россия"
+      "name": "АСТ",
+      "publisher_id": 2,
+      "address": "Москва"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Русская классика",
+      "category_id": 1,
+      "description": "Классическая русская литература"
+    }
+  ],
+  "borrow_records": [
+    {
+      "record_id": 1,
+      "book_id": 1,
+      "reader_id": 1,
+      "borrow_date": "2025-10-31T13:50:08.350493",
+      "due_date": "2025-11-07T13:50:08.350493",
+      "return_date": null,
+      "is_overdue": false
+    }
+  ],
+  "reservations": [
+    {
+      "reservation_id": 1,
+      "book_id": 2,
+      "reader_id": 2,
+      "reservation_date": "2025-10-31T13:50:08.350521",
+      "expiry_date": "2025-11-03T13:50:08.350521",
+      "is_active": true,
+      "is_expired": false
     }
   ]
 }
