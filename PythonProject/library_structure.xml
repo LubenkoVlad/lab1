@@ -1,0 +1,28 @@
+<library>
+  <name>Название библиотеки</name>
+  <authors>
+    <author>
+      <id>ID автора</id>
+      <name>Имя автора</name>
+      <country>Страна</country>
+    </author>
+  </authors>
+  <readers>
+    <reader>
+      <id>ID читателя</id>
+      <name>Имя читателя</name>
+      <phone>Телефон</phone>
+    </reader>
+  </readers>
+  <books>
+    <book>
+      <id>ID книги</id>
+      <title>Название книги</title>
+      <author_id>ID автора</author_id>
+      <year>Год издания</year>
+      <genre>Жанр</genre>
+      <is_available>Доступность</is_available>
+      <reader_id>ID читателя (если выдана)</reader_id>
+    </book>
+  </books>
+</library>

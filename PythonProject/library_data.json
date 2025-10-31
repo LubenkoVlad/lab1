@@ -1,0 +1,92 @@
+{
+  "library_name": "Центральная городская библиотека",
+  "books": [
+    {
+      "title": "Война и мир",
+      "book_id": 1,
+      "author": {
+        "name": "Лев Толстой",
+        "author_id": 1,
+        "country": "Россия"
+      },
+      "year": 1869,
+      "genre": "Роман",
+      "is_available": false,
+      "current_reader_id": 1
+    },
+    {
+      "title": "Анна Каренина",
+      "book_id": 2,
+      "author": {
+        "name": "Лев Толстой",
+        "author_id": 1,
+        "country": "Россия"
+      },
+      "year": 1877,
+      "genre": "Роман",
+      "is_available": true,
+      "current_reader_id": null
+    },
+    {
+      "title": "Преступление и наказание",
+      "book_id": 3,
+      "author": {
+        "name": "Фёдор Достоевский",
+        "author_id": 2,
+        "country": "Россия"
+      },
+      "year": 1866,
+      "genre": "Роман",
+      "is_available": false,
+      "current_reader_id": 2
+    },
+    {
+      "title": "Евгений Онегин",
+      "book_id": 4,
+      "author": {
+        "name": "Александр Пушкин",
+        "author_id": 3,
+        "country": "Россия"
+      },
+      "year": 1833,
+      "genre": "Поэма",
+      "is_available": true,
+      "current_reader_id": null
+    }
+  ],
+  "readers": [
+    {
+      "name": "Иван Иванов",
+      "reader_id": 1,
+      "phone": "+7-926-456-78-90",
+      "borrowed_books_ids": [
+        1
+      ]
+    },
+    {
+      "name": "Мария Петрова",
+      "reader_id": 2,
+      "phone": "+7-918-654-32-10",
+      "borrowed_books_ids": [
+        3
+      ]
+    }
+  ],
+  "authors": [
+    {
+      "name": "Лев Толстой",
+      "author_id": 1,
+      "country": "Россия"
+    },
+    {
+      "name": "Фёдор Достоевский",
+      "author_id": 2,
+      "country": "Россия"
+    },
+    {
+      "name": "Александр Пушкин",
+      "author_id": 3,
+      "country": "Россия"
+    }
+  ]
+}

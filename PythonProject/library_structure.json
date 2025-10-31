@@ -1,0 +1,33 @@
+{
+  "library_name": "string",
+  "books": [
+    {
+      "title": "string",
+      "book_id": "number",
+      "author": {
+        "name": "string",
+        "author_id": "number",
+        "country": "string"
+      },
+      "year": "number",
+      "genre": "string",
+      "is_available": "boolean",
+      "current_reader_id": "number|null"
+    }
+  ],
+  "readers": [
+    {
+      "name": "string",
+      "reader_id": "number",
+      "phone": "string",
+      "borrowed_books_ids": "number[]"
+    }
+  ],
+  "authors": [
+    {
+      "name": "string",
+      "author_id": "number",
+      "country": "string"
+    }
+  ]
+}
